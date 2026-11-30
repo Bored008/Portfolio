@@ -253,5 +253,18 @@
       "TailwindCSS",
       "Figma"
     ]
+  },
+  {
+    "title": "SYNAPSE",
+    "img": "https://opengraph.githubassets.com/1/Bored008/MultiagentHarness",
+    "link": "https://github.com/Bored008/MultiagentHarness",
+    "githubLink": "https://github.com/Bored008/MultiagentHarness",
+    "desc": "SYNAPSE: Tool-Agnostic Multi-Agent Collaboration Harness for Shared Team Knowledge Base Built for NexHack 2.0 — Problem Statement 01 (Generative AI Track)",
+    "tags": [
+      "Python",
+      "React.js",
+      "Supabase",
+      "Node.js"
+    ]
   }
 ]
