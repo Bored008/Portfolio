@@ -2,10 +2,12 @@
 import React, { useEffect, useRef, useState } from "react";
 import gsap from "gsap";
 import { motion } from "motion/react";
+import dynamic from "next/dynamic";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import AnimatedButton from "@/components/effects/AnimatedButton";
-import ResumeModal from "@/components/ResumeModal";
 import { rockyBilly } from "@/fonts";
+
+const ResumeModal = dynamic(() => import("@/components/ResumeModal"), { ssr: false });
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -106,10 +108,12 @@ const About: React.FC = () => {
           </div>
         </div>
       </div>
-      <ResumeModal
-        isOpen={isResumeModalOpen}
-        onClose={() => setIsResumeModalOpen(false)}
-      />
+      {isResumeModalOpen && (
+        <ResumeModal
+          isOpen={isResumeModalOpen}
+          onClose={() => setIsResumeModalOpen(false)}
+        />
+      )}
     </motion.div>
   );
 };

@@ -1,14 +1,10 @@
 import React, { useState, useEffect } from 'react';
-import localFont from 'next/font/local';
+import { mortend } from '@/fonts';
 import { House, MessagesSquare, Code, FolderGit2, HelpCircle, type LucideIcon } from "lucide-react";
 import { motion, AnimatePresence } from "motion/react";
 import Link from 'next/link';
 import gsap from 'gsap';
 import AnimatedButton from '../effects/AnimatedButton';
-
-const Mortend = localFont({
-    src: "../../fonts/MortendBold.otf"
-});
 
 interface NavLinkItem {
     id: string;
@@ -30,7 +26,7 @@ const Navbar1: React.FC = () => {
     useEffect(() => {
         const ctx = gsap.context(() => {
             const tl = gsap.timeline();
-            tl.from(".nav > *", { y: -10, opacity: 0, duration: 1, stagger: 0.5, delay: 0.4 });
+            tl.from(".nav > *", { y: -8, duration: 0.5, stagger: 0.1 });
         });
 
         const observerOptions: IntersectionObserverInit = {
@@ -62,10 +58,10 @@ const Navbar1: React.FC = () => {
 
     return (
         <div className='nav flex justify-between items-center px-4 md:px-8 lg:px-20 xl:px-60 md:mt-4 mt-3'>
-            <Link href="/" className={`inline-flex items-center leading-none md:bg-gradient-to-b md:from-[#EA8E4B] md:to-[#FAED44] md:bg-clip-text md:text-transparent text-white text-[32px] ${Mortend.className}`}>BORUI</Link>
+            <Link href="/" className={`inline-flex items-center leading-none md:bg-gradient-to-b md:from-[#EA8E4B] md:to-[#FAED44] md:bg-clip-text md:text-transparent text-white text-[32px] ${mortend.className}`}>BORUI</Link>
             
             {/* Nav Pill */}
-            <div className={`fixed bottom-6 md:top-4 md:bottom-auto left-1/2 -translate-x-1/2 flex items-center justify-center w-auto bg-black border border-white/65 md:border-none md:py-[5px] md:px-[5px] py-[7px] ${activeSection === 'home' ? 'pl-[8px]' : 'pl-[18px]'} ${activeSection === 'faq' ? 'pr-[8px]' : 'pr-[18px]'} rounded-[32px] md:rounded-full z-50 gap-[25px]`}>
+            <div className={`fixed bottom-6 md:top-4 md:bottom-auto left-1/2 -translate-x-1/2 flex items-center justify-center w-auto max-w-[calc(100vw-16px)] bg-black border border-white/65 md:border-none md:py-[5px] md:px-[5px] py-[7px] ${activeSection === 'home' ? 'pl-[8px]' : 'pl-[12px] sm:pl-[18px]'} ${activeSection === 'faq' ? 'pr-[8px]' : 'pr-[12px] sm:pr-[18px]'} rounded-[32px] md:rounded-full z-50 gap-2 sm:gap-4 md:gap-[25px]`}>
                 {navLinks.map((link) => (
                     <a
                         key={link.id}

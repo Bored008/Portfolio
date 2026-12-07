@@ -1,3 +1,4 @@
+"use client";
 import React from "react";
 import Image from "next/image";
 import { type DesignItem } from "@/data/webdesign";
@@ -22,7 +23,7 @@ export const DesignCard: React.FC<DesignCardProps> = ({ design, className = "" }
           src={design.img}
           alt={design.title}
           fill
-          sizes="(max-width: 768px) 90vw, 35vw"
+          sizes="(max-width: 768px) 92vw, 280px"
           className={
             design.imgClass ||
             "object-cover object-top"

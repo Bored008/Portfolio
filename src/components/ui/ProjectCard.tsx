@@ -1,3 +1,4 @@
+"use client";
 import React from "react";
 import Image from "next/image";
 import { type ProjectItem } from "@/data/projects";
@@ -19,13 +20,14 @@ export const ProjectCard: React.FC<ProjectCardProps> = ({ project, className = "
             src={project.img}
             alt={project.title}
             fill
-            sizes="(max-width: 768px) 90vw, (max-width: 1200px) 45vw, 30vw"
+            unoptimized={project.img.startsWith("http")}
+            sizes="(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 400px"
             className="object-cover object-top"
           />
         </div>
-        <div className="flex justify-between items-center mt-3">
-          <div className="text-[24px] font-semibold">{project.title}</div>
-          <div className="flex items-center gap-1.5 shrink-0 ml-2">
+        <div className="flex justify-between items-center gap-2 mt-3 flex-wrap">
+          <div className="text-[20px] sm:text-[24px] font-semibold min-w-0 truncate">{project.title}</div>
+          <div className="flex items-center gap-1.5 shrink-0">
             {liveUrl && (
               <a
                 href={liveUrl}
