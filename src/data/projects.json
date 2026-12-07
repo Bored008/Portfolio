@@ -266,5 +266,33 @@
       "TailwindCSS",
       "Figma"
     ]
+  },
+  {
+    "title": "Qurovo Task",
+    "img": "https://opengraph.githubassets.com/1/Bored008/Qurovo-task",
+    "link": "https://github.com/Bored008/Qurovo-task",
+    "githubLink": "https://github.com/Bored008/Qurovo-task",
+    "desc": "ABC Healthcare AI — Authentication & User Management A Next.js (App Router, TypeScript, Tailwind CSS) implementation of the ABC Healthcare AI authentication experience, featuring full Signup, Login, Logout, Password Reset, and User Removal backed by local JSON file storage and salted scrypt password hashing.",
+    "tags": [
+      "HTML",
+      "Next.js",
+      "React.js",
+      "TypeScript",
+      "TailwindCSS",
+      "Node.js"
+    ]
+  },
+  {
+    "title": "Ritvamai",
+    "img": "https://opengraph.githubassets.com/1/Bored008/Ritvamai",
+    "link": "https://github.com/Bored008/Ritvamai",
+    "githubLink": "https://github.com/Bored008/Ritvamai",
+    "desc": "Ritvam (ritvam.ai) — Enterprise AI Infrastructure Landing Page A calm, minimalist enterprise landing page built for Ritvam (ritvam.ai), designed for security leaders, compliance teams, and engineering leads evaluating enterprise AI infrastructure across Governance, Observability, Context, and Inference.",
+    "tags": [
+      "TypeScript",
+      "Next.js",
+      "React.js",
+      "TailwindCSS"
+    ]
   }
 ]
